@@ -1,11 +1,11 @@
 ### Getting Started
 
-If you're starting out with Slate, you'll probably want to read these articles:
+If you're starting out, you'll probably want to read these articles:
 
 * [Installing Slate](wiki/Installing-Slate)
-* [How to Edit Slate Markdown files](wiki/Markdown-Syntax)
-* [Publishing with Slate](wiki/Deploying-Slate) — Either to Github Pages, or your own server.
-* [Github Pages Custom Domain Names with Slate](wiki/Deploying-Slate#custom-domains-with-github)
+* [How to Edit Markdown files](wiki/Markdown-Syntax)
+* [Publishing](wiki/Deploying-Slate) — Either to Github Pages, or your own server.
+* [Github Pages Custom Domain Names](wiki/Deploying-Slate#custom-domains-with-github)
 
 ### The Table of Contents
 
@@ -22,6 +22,6 @@ If you're starting out with Slate, you'll probably want to read these articles:
 
 ### Advanced
 
-* [Editing Slate's General Appearance](wiki/Custom-Slate-Themes)
+* [Editing General Appearance](wiki/Custom-Slate-Themes)
 * [Updating Slate to the newest version](wiki/Updating-Slate)
 * [Using Includes](wiki/Using-Includes)
