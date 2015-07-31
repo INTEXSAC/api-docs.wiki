@@ -22,6 +22,6 @@ If you're starting out, you'll probably want to read these articles:
 
 ### Advanced
 
-* [Editing General Appearance](wiki/Custom-Slate-Themes)
+* [Editing General Appearance](wiki/Custom-Themes)
 * [Updating Slate to the newest version](wiki/Updating-Slate)
 * [Using Includes](wiki/Using-Includes)
